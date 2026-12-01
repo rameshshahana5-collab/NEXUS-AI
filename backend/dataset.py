@@ -15,7 +15,6 @@ client = MongoClient(
 
 db = client["nexus_ai"]
 users_collection = db["users"]
-users_collection = db["users"]
 resumes_collection = db["resumes"]
 jobs_collection = db["jobs"]
 
