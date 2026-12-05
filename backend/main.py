@@ -10,23 +10,28 @@ from auth import hash_password, verify_password
 from jwt_handler import create_access_token, verify_access_token
 from resume import extract_resume_text
 
+
 app = FastAPI(
     title="NEXUS AI",
     description="AI Powered Career Intelligence Platform",
     version="1.0.0"
 )
 
+
 # CORS CONFIGURATION
 app.add_middleware(
     CORSMiddleware,
     allow_origins=[
         "http://localhost:5173",
-        "http://127.0.0.1:5173"
+        "http://127.0.0.1:5173",
+        "https://nexus-ai-phi-tawny.vercel.app"
     ],
     allow_credentials=True,
     allow_methods=["*"],
     allow_headers=["*"],
 )
+    
+
 
 # USER MODELS
 class UserRegister(BaseModel):
