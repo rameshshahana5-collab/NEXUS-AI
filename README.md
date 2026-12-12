@@ -85,7 +85,20 @@ To help students understand their existing skills, improve their resumes, identi
 
 ## 📌 Project Status
 
-Core features implemented. Testing, documentation, and deployment preparation are in progress.
+Project development completed.
+
+- Frontend deployed successfully on Vercel.
+- Backend deployed successfully on Render.
+- MongoDB Atlas connected.
+- Core features implemented and tested.
+- Live application available.
+
+
+## 🌐 Live Application
+
+Frontend: https://nexus-ai-phi-tawny.vercel.app/
+
+Backend: https://nexus-ai-backend-1nxf.onrender.com/
 
 ## 👩‍💻 Author
 
